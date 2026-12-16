@@ -10,7 +10,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@forge/bridge": "^5.17.0",
+    "@forge/bridge": "^7.5.1",
     "@vitejs/plugin-react": "^5.0.0",
     "fflate": "^0.8.2",
     "react": "^19.0.0",
