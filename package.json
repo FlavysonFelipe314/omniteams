@@ -11,10 +11,10 @@
     "tunnel": "npm --prefix static/dashboard run build && forge tunnel"
   },
   "dependencies": {
-    "@forge/api": "^7.2.2",
+    "@forge/api": "^8.6.1",
     "@forge/resolver": "^1.8.0"
   },
   "devDependencies": {
-    "@forge/cli": "^13.5.0"
+    "@forge/cli": "^16.2.0"
   }
 }
